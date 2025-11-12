@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Teachable Machine — Centered Webcam + Bars</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="page">
+    <div class="card">
+      <h1 class="title">Teachable Machine</h1>
+
+      <!-- Card content: webcam box + info -->
+      <div class="content">
+        <div id="webcam-card">
+          <div id="webcam-wrapper">
+            <!-- webcam.canvas will be appended here -->
+          </div>
+          <div id="loading">Loading model…</div>
+        </div>
+
+        <div id="results">
+          <h2 class="sub">Predictions</h2>
+          <div id="label-container"></div>
+        </div>
+      </div>
+
+      <footer class="foot">Model source: teachablemachine.withgoogle.com</footer>
+    </div>
+  </main>
+
+  <!-- TensorFlow.js and Teachable Machine -->
+  <script src="https://cdn.jsdelivr.net/npm/@tensorflow/tfjs@latest/dist/tf.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/@teachablemachine/image@latest/dist/teachablemachine-image.min.js"></script>
+  <script src="kuy.js"></script>
+</body>
+</html>
